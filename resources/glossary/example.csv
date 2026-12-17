@@ -1,0 +1,6 @@
+source,target,match_type,notes
+stop-loss,止损,phrase,保留其关联的触发价
+take profit,止盈,phrase,也可能是动词短语；不要独立于上下文强制替换
+risk/reward ratio,风险回报比,phrase,保留原文比例及其顺序
+scale out,分批减仓,phrase,不能译成全部平仓
+short squeeze,空头挤压,phrase,不能用 short 的单词规则覆盖

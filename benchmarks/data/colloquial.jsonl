@@ -1,0 +1,12 @@
+{"id":"col-001","source":"Hey, any chance you can swing by after work?","reference":"嘿，你下班后方便顺路过来一下吗？","checks":["是随口询问下班后能不能过来，不是强制要求。"]}
+{"id":"col-002","source":"I'm not mad. I just wish you'd given me a heads-up.","reference":"我没生气，就是希望你能提前跟我说一声。","checks":["保留没生气及对事先通知的遗憾。"]}
+{"id":"col-003","source":"I'll grab coffee if you're still around in 20 minutes.","reference":"如果你 20 分钟后还在这附近，我就去买杯咖啡。","checks":["20 分钟后对方还在是条件。"]}
+{"id":"col-004","source":"Yeah, no, I get it. Let's just call it a day.","reference":"嗯，我懂。今天就先到这儿吧。","checks":["按口语理解语气词；call it a day 指收工。"]}
+{"id":"col-005","source":"Could've sworn I left my keys on the counter.","reference":"我明明记得把钥匙放在台面上了。","checks":["表达强烈记忆，不是宣誓，也不应武断译成确知事实。"]}
+{"id":"col-006","source":"My bad, I mixed up Thursday and Friday.","reference":"怪我，我把周四和周五搞混了。","checks":["保留道歉语气和两个正确的星期。"]}
+{"id":"col-007","source":"Don't wait up for me; the train's running late again.","reference":"不用熬夜等我，火车又晚点了。","checks":["wait up 表示熬夜等人，晚点是再次发生。"]}
+{"id":"col-008","source":"I'm down for pizza, as long as we don't get pineapple.","reference":"吃披萨我没问题，只要别点菠萝口味的。","checks":["down for 表示愿意，不是情绪低落；排除菠萝。"]}
+{"id":"col-009","source":"It was $12 each, not $12 for the whole thing.","reference":"是每份 12 美元，不是合计 12 美元。","checks":["两个 12 各自对应单价与被否定的总价。"]}
+{"id":"col-010","source":"No rush—whenever you get a minute is fine.","reference":"不着急，你什么时候有空都行。","checks":["a minute 是有空的口语说法，不是必须在一分钟内。"]}
+{"id":"col-011","source":"I was gonna text you, but my phone died halfway home.","reference":"我本来想给你发消息，但回家路上手机没电了。","checks":["phone died 指手机没电；消息本来想发，不是已发送。"]}
+{"id":"col-012","source":"It's not that I don't like the place. It's just a bit out of the way.","reference":"不是我不喜欢那个地方，就是有点不顺路。","checks":["双重否定不等于不喜欢；out of the way 表示不顺路。"]}
